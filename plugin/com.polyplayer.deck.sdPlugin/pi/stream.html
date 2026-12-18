@@ -9,7 +9,7 @@
   :root { --bg: #0C0D10; --s1: #14161B; --s2: #1B1E25; --s3: #23272F; --line: rgba(255,255,255,.07); --tx: #ECEDEF; --mu: #8B909A; --mu2: #5F646D; --acc: #FF6A4D; --acc-grad: linear-gradient(135deg, #FF9A5C, #F0484E); }
   * { box-sizing: border-box; }
   html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--tx); font: 13.5px/1.45 Inter, "Segoe UI", system-ui, sans-serif; letter-spacing: -.005em; }
-  body { background: radial-gradient(520px 220px at 10% -10%, rgba(255,106,77,.13), transparent 60%), var(--bg); background-attachment: fixed; }
+  body { background: radial-gradient(520px 220px at 10% -10%, rgba(255,106,77,.13), transparent 60%), var(--bg); }
   [hidden] { display: none !important; }
   .wrap { padding: 14px 16px 16px; max-width: 520px; }
   .head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
@@ -19,7 +19,7 @@
   #list { display: flex; flex-direction: column; gap: 4px; max-height: 300px; overflow-y: auto; margin: 0 -4px; padding: 0 4px; }
   #list::-webkit-scrollbar { width: 8px; }
   #list::-webkit-scrollbar-thumb { background: var(--s3); border-radius: 4px; }
-  .row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 8px 14px 8px 8px; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.045); color: inherit; font: inherit; text-align: left; cursor: pointer; backdrop-filter: blur(12px); box-shadow: 0 8px 20px -10px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.06); transition: background .15s, border-color .15s, box-shadow .15s, transform .15s; }
+  .row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 8px 14px 8px 8px; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.045); color: inherit; font: inherit; text-align: left; cursor: pointer; box-shadow: 0 8px 20px -10px rgba(0,0,0,.75), inset 0 1px 0 rgba(255,255,255,.06); transition: background .15s, border-color .15s, box-shadow .15s, transform .15s; }
   .row:hover { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.14); }
   .row:active { transform: scale(.99); }
   .row:focus-visible { outline: 2px solid var(--acc); outline-offset: 1px; }
